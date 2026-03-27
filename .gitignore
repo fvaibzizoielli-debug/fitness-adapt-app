@@ -1,0 +1,5 @@
+fitness.db
+meals/
+__pycache__/
+*.pyc
+.DS_Store
